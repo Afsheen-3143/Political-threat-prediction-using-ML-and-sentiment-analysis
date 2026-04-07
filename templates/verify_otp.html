@@ -1,0 +1,6 @@
+<!-- templates/verify_otp.html -->
+<form action="/verify_otp" method="post">
+    <input type="hidden" name="email" value="{{ email }}">
+    <input type="number" name="otp" placeholder="Enter OTP" required>
+    <button type="submit">Verify OTP</button>
+</form>

@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Prediction Result</title>
+    <style>
+        body { font-family: Arial, sans-serif; padding: 20px; }
+        .result-card {
+            border: 2px solid #333;
+            border-radius: 10px;
+            padding: 20px;
+            max-width: 600px;
+            margin: 20px auto;
+        }
+        .high-threat { color: #dc3545; }
+        .low-threat { color: #28a745; }
+        .confidence-meter {
+            height: 20px;
+            background: #eee;
+            border-radius: 10px;
+            overflow: hidden;
+            margin: 10px 0;
+        }
+        .confidence-fill {
+            height: 100%;
+            background: linear-gradient(90deg, #ff6b6b, #ff8787);
+        }
+    </style>
+</head>
+<body>
+    <div class="result-card">
+        <h2>Political Security Threat Analysis</h2>
+        
+        <h3>Original Text:</h3>
+        <p>{{ original_text }}</p>
+        
+        <h3>Threat Level:</h3>
+        <p class="{% if prediction == 'Threat' %}high-political-threat{% elif prediction == 'Safe' %}low-political-threat{% else %}neutral-political-threat{% endif %}">
+            {{ threat_level }}
+        </p>
+        
+<a href="/form" class="btn btn-primary">Scan Another File</a>
+<a href="/home" class="btn btn-primary">Return Home</a>
+</body>
+</html>
+    
+     

@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>OTP Verification</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body>
+    <div class="container mt-5">
+        <h2>OTP Verification</h2>
+            <!-- templates/val.html -->
+<form action="/verify_otp" method="POST">
+    <input type="hidden" name="email" value="{{ email }}">
+    <input type="text" name="otp" placeholder="Enter OTP" required>
+    <button type="submit">Verify OTP</button>
+</form>
+           
+        
+    </div>
+</body>
+</html>
